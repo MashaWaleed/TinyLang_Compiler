@@ -1,0 +1,34 @@
+{ Test all token types in TINY language }
+
+{ Test 1: Reserved words }
+if then else end repeat until read write
+
+{ Test 2: Identifiers }
+x abc xyz counter factorial temp
+
+{ Test 3: Numbers }
+0 1 123 9999
+
+{ Test 4: Special symbols }
++ - * / < = ( ) ;
+
+{ Test 5: Assignment operator }
+x := 10;
+y := 20;
+
+{ Test 6: Complete expressions }
+sum := x + y;
+diff := x - y;
+prod := x * y;
+quot := x / y;
+
+{ Test 7: Complex program structure }
+read n;
+if 0 < n then
+    result := 1;
+    repeat
+        result := result * n;
+        n := n - 1
+    until n = 0;
+    write result
+end

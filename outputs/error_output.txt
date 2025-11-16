@@ -1,0 +1,32 @@
+TINY Language Scanner Output
+=============================
+
+Token Value         Token Type          
+----------------------------------------
+read                READ                
+x                   IDENTIFIER          
+;                   SEMICOLON           
+y                   IDENTIFIER          
+5                   NUMBER              
+;                   SEMICOLON           
+z                   IDENTIFIER          
+:=                  ASSIGN              
+10                  NUMBER              
+20                  NUMBER              
+;                   SEMICOLON           
+if                  IF                  
+x                   IDENTIFIER          
+<                   LESSTHAN            
+10                  NUMBER              
+then                THEN                
+write               WRITE               
+x                   IDENTIFIER          
+end                 END                 
+result              IDENTIFIER          
+:=                  ASSIGN              
+x                   IDENTIFIER          
+*                   MULT                
+2                   NUMBER              
+;                   SEMICOLON           
+
+Total tokens: 25

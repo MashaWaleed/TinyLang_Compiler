@@ -1,0 +1,22 @@
+{ Test file to demonstrate error handling in TINY scanner }
+
+{ Valid tokens first }
+read x;
+
+{ Error 1: Incomplete assignment operator }
+y : 5;
+
+{ Error 2: Unknown character }
+z := 10 @ 20;
+
+{ Valid code }
+if x < 10 then
+    write x
+end
+
+{ Error 3: Identifier starting with digit (will be caught) }
+{ Note: In our implementation, 3abc will be tokenized as NUMBER(3) then IDENTIFIER(abc) }
+{ which is the correct behavior - the parser would catch the syntax error }
+
+{ More valid code }
+result := x * 2;
